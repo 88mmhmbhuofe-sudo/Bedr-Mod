@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Mods | مودات ماينكرافت بيدروك</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      color: #f4f7fb;
+      background: radial-gradient(circle at top, #183d35 0, #101a20 45%, #0b1117 100%);
+      min-height: 100vh;
+    }
+    header {
+      padding: 38px 18px 30px;
+      text-align: center;
+      background: linear-gradient(135deg, #123d32, #172b35);
+      border-bottom: 1px solid #31584e;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(30px, 6vw, 48px); }
+    header p { color: #c6d8d1; margin: 0 0 22px; }
+    .telegram {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 12px;
+      background: #229ed9;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 6px 20px #0005;
+    }
+    .telegram:hover { background: #168ac1; }
+    main { width: min(1100px, 92%); margin: 34px auto 60px; }
+    .section-title { margin: 0 0 18px; font-size: 25px; }
+    .mods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+    .mod-card {
+      overflow: hidden;
+      background: #17232b;
+      border: 1px solid #2b4149;
+      border-radius: 16px;
+      box-shadow: 0 10px 28px #0003;
+    }
+    .mod-image {
+      height: 155px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #244c3c, #1d3440);
+      color: #d3e8dd;
+      font-size: 48px;
+    }
+    .mod-info { padding: 16px; }
+    .mod-info h3 { margin: 0 0 8px; }
+    .mod-info p { color: #bdcbd0; line-height: 1.7; min-height: 48px; }
+    .download {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      border-radius: 10px;
+      background: #2e9b65;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .download:hover { background: #258454; }
+    .empty-note {
+      color: #9fb0b7;
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+    }
+    footer { text-align: center; padding: 20px; color: #91a3aa; border-top: 1px solid #26363d; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☀️ Solar Mods</h1>
+    <p>أفضل مودات ماينكرافت بيدروك بمكان واحد</p>
+    <a class="telegram" href="https://t.me/solarcc" target="_blank" rel="noopener noreferrer">انضم لقناتنا على التليكرام</a>
+  </header>
+
+  <main>
+    <h2 class="section-title">المودات المتوفرة</h2>
+    <section class="mods" id="mods">
+      <!-- انسخ بطاقة المود وغيّر الاسم والوصف ورابط التحميل لإضافة مود جديد -->
+      <article class="mod-card">
+        <div class="mod-image">📦</div>
+        <div class="mod-info">
+          <h3>مود جديد قريباً</h3>
+          <p>مكان مخصص لإضافة مودات ماينكرافت Bedrock.</p>
+          <a class="download" href="#" aria-disabled="true" onclick="return false;">قريباً</a>
+        </div>
+      </article>
+    </section>
+    <p class="empty-note">الموقع مخصص لمودات Minecraft Bedrock فقط.</p>
+  </main>
+
+  <footer>© 2026 Solar Mods</footer>
+</body>
+</html>
